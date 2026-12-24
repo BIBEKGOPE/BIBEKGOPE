@@ -1,6 +1,6 @@
 # Hi, I’m Bibek Gope 👋
  
-<img src="./intro.svg" alt="Bibek Gope, software developer: full-stack (React, Next.js, Node.js), automation and ML (Selenium, Playwright, GNNs)." width="100%">
+   Software Engineer : Full-Stack : AI/ ML Researcher(GNN)
  
 ## 💼 Experience
  
