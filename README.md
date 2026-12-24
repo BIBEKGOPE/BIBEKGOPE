@@ -1,6 +1,6 @@
 # Hi, I’m Bibek Gope 👋
  
-   Software Engineer : Full-Stack : AI/ ML Researcher(GNN)
+   Software Engineer : Full-Stack Dev : AI/ ML Researcher(GNN)
  
 ## 💼 Experience
  
